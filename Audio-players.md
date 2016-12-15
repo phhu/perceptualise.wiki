@@ -5,3 +5,5 @@ Would also need to be able to record.... Looks possible. e.g. https://developers
 Would it be possible to create a loop?? Some kind of buffer??
 
 There's a buffer for playback - see e.g. https://developer.mozilla.org/en-US/Apps/Fundamentals/Audio_and_video_delivery/buffering_seeking_time_ranges
+
+Might be possible to stream to player - something like socket.io - emit / buffer /play
