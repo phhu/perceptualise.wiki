@@ -1,0 +1,1 @@
+Wavesurfer.js looks reasonable: https://wavesurfer-js.org/docs/methods.html 
