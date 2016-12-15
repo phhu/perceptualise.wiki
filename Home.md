@@ -1,1 +1,1 @@
-Welcome to the perceptualise wiki!
+Draft experimental design for improvement of perceptual learning in various fields.
