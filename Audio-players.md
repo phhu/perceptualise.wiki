@@ -1,1 +1,5 @@
 Wavesurfer.js looks reasonable: https://wavesurfer-js.org/docs/methods.html 
+
+Would also need to be able to record.... Looks possible. e.g. https://developers.google.com/web/updates/2016/01/mediarecorder . Could either use separate recording and playback mechanisms or try to combine..... 
+
+Would it be possible to create a loop?? Some kind of buffer??
